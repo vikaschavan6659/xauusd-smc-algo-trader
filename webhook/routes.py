@@ -27,7 +27,9 @@ def webhook():
         tp=data["tp"]
     )
 
-    TradeService.process_trade(signal)
+    OrderValidator.validate(signal)
+
+    print("Validation Successful")
 
     return jsonify({
         "status": "success"
