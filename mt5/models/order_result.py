@@ -4,5 +4,7 @@ from dataclasses import dataclass
 @dataclass
 class OrderResult:
     success: bool
-    ticket: int
-    message: str
+    retcode: int
+    order: int
+    deal: int
+    comment: str
